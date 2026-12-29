@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Heart Puzzle</title>
-<meta name="claude:search" content="Heart Puzzle is a romantic jigsaw mini-game. Drag the scattered pieces into the grid to rebuild a heart, then pull the ribbon on a 3D heart-shaped gift box to reveal a flower bouquet and a love message. Made as a gift by @Gaanggers.">
+<meta name="claude:search" content="Heart Puzzle is a romantic jigsaw mini-game. Drag the scattered pieces into the grid to rebuild a heart, then pull the ribbon on a 3D heart-shaped gift box to reveal a flower bouquet and a love message. Made as a gift by Jacob.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700&family=Caveat:wght@500;700&display=swap">
 <style>
@@ -246,7 +246,7 @@ function win(){
   busy=true;clearInterval(timer);st.classList.add('won');petals();
   setTimeout(function(){if(window.THREE)openGift();else plainEnd()},1100);
 }
-var GIFTMSG='Hey my lovely (nama bf/gf).\n\nI know this is just a little puzzle, but I wanted to give you something that took real effort, because you deserve effort.\n\nYou make ordinary days feel softer. You listen when I ramble, you laugh at my bad jokes, and somehow the hard days get easier just because you are there.\n\nI am not great at saying this out loud, so here it is on a screen: I am so grateful for you, and I love you.\n\nEvery piece fell into place, just like us. \ud83d\udc97';
+var GIFTMSG='Hey my lovely Meeya.\n\nIf I'm being completely honest, you're still the person I want to tell my stories to, the person whose thoughts I want to hear, and the person I want to experience life with. I know things weren't always right between us, and I know I had my own shortcomings. But despite everything, my admiration for you never disappeared. I don't want to come back just because I miss what we had. I want to come back because I still see a future worth building with you. I still choose you, and if you're willing, I'd love to have another chance at us. \ud83d\udc97';
 function plainEnd(){
   $('mcard').innerHTML='<h2 class="t">Heart complete! \ud83d\udc96</h2><p class="msg"></p><div class="acts" style="margin-top:0"><button class="b g" id="mn">Play again</button></div>';
   $('mcard').querySelector('.msg').textContent=GIFTMSG;
@@ -259,7 +259,7 @@ function openGift(){
   ['gmsg','ghint','pull'].forEach(function(i){$(i).classList.add('hidden')});
   if(!GF)GF=initGift();
   GF.reset();cancelAnimationFrame(graf);
-  [].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='With love @Gaanggers'});
+  [].forEach.call(document.querySelectorAll('.credit'),function(e){e.textContent='With love Jacob'});
   (function loop(){graf=requestAnimationFrame(loop);GF.frame()})();
 }
 function closeGift(){cancelAnimationFrame(graf);$('gift').classList.add('hidden');start(0)}
