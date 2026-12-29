@@ -246,7 +246,7 @@ function win(){
   busy=true;clearInterval(timer);st.classList.add('won');petals();
   setTimeout(function(){if(window.THREE)openGift();else plainEnd()},1100);
 }
-var GIFTMSG='Hey my lovely Meeya.\n\nIf I'm being completely honest, you're still the person I want to tell my stories to, the person whose thoughts I want to hear, and the person I want to experience life with. I know things weren't always right between us, and I know I had my own shortcomings. But despite everything, my admiration for you never disappeared. I don't want to come back just because I miss what we had. I want to come back because I still see a future worth building with you. I still choose you, and if you're willing, I'd love to have another chance at us. \ud83d\udc97';
+var GIFTMSG='Hey my lovely Meeya.\n\nIf I\'m being completely honest, you\'re still the person I want to tell my stories to, the person whose thoughts I want to hear, and the person I want to experience life with. I know things weren\'t always right between us, and I know I had my own shortcomings. But despite everything, my admiration for you never disappeared. I don\'t want to come back just because I miss what we had. I want to come back because I still see a future worth building with you. I still choose you, and if you\'re willing, I\'d love to have another chance at us. \ud83d\udc97';
 function plainEnd(){
   $('mcard').innerHTML='<h2 class="t">Heart complete! \ud83d\udc96</h2><p class="msg"></p><div class="acts" style="margin-top:0"><button class="b g" id="mn">Play again</button></div>';
   $('mcard').querySelector('.msg').textContent=GIFTMSG;
